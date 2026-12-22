@@ -1,0 +1,15 @@
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+kaggle.json
+data/raw/
+data/processed/
+models/*.pth
+models/*.pt
+models/*.h5
+!data/splits/
+!data/splits/*.csv
+!data/splits/*.json
